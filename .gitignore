@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual env
+.venv/
+venv/
+.env
+.env.*
+
+# OS
+.DS_Store
+
+# NLP / ML
+
+checkpoints/
+embeddings/
+data/raw/
+data/tmp/
+
+# Logs
+logs/
+
