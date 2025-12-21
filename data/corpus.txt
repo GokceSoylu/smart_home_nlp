@@ -1,0 +1,245 @@
+ışığı yak
+ışığı aç
+lambayı yak
+lambayı aç
+aydınlatmayı aç
+ışıkları yak
+ışıkları aç
+odayı aydınlat
+lambayı çalıştır
+ışığı aktif et
+aydınlatmayı çalıştır
+lambaları yak
+ışık aç
+lamba aç
+aydınlatma aç
+ışığı çalıştır
+lambayı aktif et
+ışıkları aktif et
+odayı aydınlatmayı aç
+ışık sistemi aç
+ışığı kapat
+ışığı söndür
+lambayı kapat
+lambayı söndür
+aydınlatmayı kapat
+ışıkları kapat
+ışıkları söndür
+lambaları kapat
+ışığı devre dışı bırak
+lambayı durdur
+aydınlatmayı durdur
+ışığı kapalı yap
+ışıkları kapalı yap
+lambayı kapalı yap
+aydınlatmayı kapalı yap
+ışık kapat
+lamba kapat
+ışıkları durdur
+lambaları durdur
+ışık sistemi kapat
+parlaklığı arttır
+ışığı arttır
+ışığı yükselt
+aydınlatmayı arttır
+ışıkları güçlendir
+ışığı daha parlak yap
+parlaklığı yükselt
+aydınlatma seviyesini arttır
+ışık seviyesini arttır
+ışığı güçlendir
+lambayı daha parlak yap
+ışıkları arttır
+aydınlatmayı yükselt
+ışık seviyesini yükselt
+parlaklığı çoğalt
+ışığı çoğalt
+lambayı güçlendir
+ışık gücünü arttır
+aydınlatma gücünü arttır
+ışığı maksimuma yaklaştır
+parlaklığı azalt
+ışığı azalt
+ışığı düşür
+aydınlatmayı azalt
+ışıkları kıs
+lambayı kıs
+ışığı daha az yap
+parlaklığı düşür
+aydınlatma seviyesini azalt
+ışık seviyesini azalt
+ışığı zayıflat
+lambayı zayıflat
+ışıkları azalt
+aydınlatmayı düşür
+ışık seviyesini düşür
+parlaklığı kıs
+ışığı kısmak
+lambayı azalt
+aydınlatma gücünü azalt
+ışığı minimuma yaklaştır
+kırmızı ışık
+ışığı kırmızı yap
+kırmızıya çevir
+lambayı kırmızı yap
+kırmızı renk
+kırmızı aydınlatma
+ışık rengini kırmızı yap
+kırmızı ışığı aç
+aydınlatmayı kırmızı yap
+kırmızı ışık yak
+lambayı kırmızıya ayarla
+kırmızı mod
+kırmızı ışık modu
+ışığı kırmızıya ayarla
+kırmızı renkli ışık
+yeşil ışık
+ışığı yeşil yap
+yeşile çevir
+lambayı yeşil yap
+yeşil renk
+yeşil aydınlatma
+ışık rengini yeşil yap
+yeşil ışığı aç
+aydınlatmayı yeşil yap
+yeşil ışık yak
+lambayı yeşile ayarla
+yeşil mod
+yeşil ışık modu
+ışığı yeşile ayarla
+yeşil renkli ışık
+mavi ışık
+ışığı mavi yap
+maviye çevir
+lambayı mavi yap
+mavi renk
+mavi aydınlatma
+ışık rengini mavi yap
+mavi ışığı aç
+aydınlatmayı mavi yap
+mavi ışık yak
+lambayı maviye ayarla
+mavi mod
+mavi ışık modu
+ışığı maviye ayarla
+mavi renkli ışık
+prizi aç
+priz aç
+fişi tak
+prizi çalıştır
+prize elektrik ver
+prizi aktif et
+priz çalışsın
+fişi aç
+prizi devreye al
+prize güç ver
+priz bağlantısını aç
+prizi başlat
+priz sistemini aç
+prizi açar mısın
+prizi etkinleştir
+prizi kapat
+priz kapat
+fişi çıkar
+prizi durdur
+prizin elektriğini kes
+prizi devre dışı bırak
+priz kapansın
+fişi kapat
+prizi kapalı yap
+prize giden elektriği kes
+priz bağlantısını kapat
+prizi sonlandır
+priz sistemini kapat
+prizi kapatır mısın
+prizi etkisizleştir
+klimayı aç
+klima aç
+klimayı çalıştır
+klimayı aktif et
+soğutmayı aç
+klimayı başlat
+klima çalışsın
+klimayı devreye al
+klima sistemini aç
+klimayı soğutmaya al
+klima modunu aç
+klimayı açar mısın
+klima başlasın
+klimayı etkinleştir
+klima açıl
+klimayı kapat
+klima kapat
+klimayı durdur
+klimayı kapalı yap
+klimayı devre dışı bırak
+soğutmayı kapat
+klima kapansın
+klima çalışmayı durdursun
+klimayı sonlandır
+klima sistemini kapat
+klimayı kapatır mısın
+klima kapalı olsun
+klimayı etkisizleştir
+klima kapan
+klima dur
+ısıtmayı aç
+ısıtıcıyı aç
+ısıtmayı çalıştır
+ısıtmayı aktif et
+evi ısıt
+odayı ısıt
+ısıtıcıyı çalıştır
+ısıtmayı başlat
+ısıtma sistemini aç
+sıcaklığı arttırmak için ısıtmayı aç
+ısıtıcıyı devreye al
+ısıtma modu aç
+ısıtmayı açar mısın
+ısıtıcı çalışsın
+ısıtma başlasın
+ısıtmayı kapat
+ısıtıcıyı kapat
+ısıtmayı durdur
+ısıtmayı kapalı yap
+ısıtmayı devre dışı bırak
+ısıtma sistemini kapat
+ısıtıcıyı durdur
+ısıtma kapansın
+ısıtmayı sonlandır
+ısıtıcıyı kapatır mısın
+ısıtma kapalı olsun
+ısıtıcıyı etkisizleştir
+ısıtma dur
+ısıtmayı kapat lütfen
+ısıtıcıyı kapalı yap
+sıcaklığı arttır
+sıcaklığı yükselt
+ortamı ısıt
+dereceyi arttır
+sıcaklığı biraz arttır
+ısıyı yükselt
+sıcaklık seviyesini arttır
+sıcaklığı yukarı al
+dereceyi yükselt
+ortam sıcaklığını arttır
+sıcaklığı çoğalt
+ısı seviyesini arttır
+sıcaklığı artır
+sıcaklık yükselsin
+ısıyı arttır
+sıcaklığı düşür
+sıcaklığı azalt
+ortamı soğut
+dereceyi düşür
+sıcaklığı biraz düşür
+ısıyı azalt
+sıcaklık seviyesini azalt
+sıcaklığı aşağı al
+dereceyi azalt
+ortam sıcaklığını düşür
+sıcaklığı azalt
+ısı seviyesini düşür
+sıcaklık düşsün
+ortamı serinlet
+ısıyı düşür
